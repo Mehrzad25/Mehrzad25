@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Mehrzad (Nariman) 👋</h1>
+<h1 align="center">Hi there, I'm Mehrzad👋</h1>
 <h3 align="center">Computer Engineer & Web Developer 🚀</h3>
 
 <p align="center">
